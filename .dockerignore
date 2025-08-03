@@ -1,0 +1,48 @@
+# .dockerignore - Optimize Docker build context
+
+# Git
+.git
+.gitignore
+
+# Documentation
+README.md
+*.md
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Go specific
+# Don't ignore go.mod and go.sum as they're needed for dependency resolution
+
+# Local development
+.env
+.env.local
+
+# Build artifacts (we build inside Docker)
+bin/
+dist/
+
+# Docker
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# Makefile (not needed in container)
+Makefile
